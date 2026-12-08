@@ -1,4 +1,4 @@
-![github-header-train5d](https://github.com/user-attachments/assets/ce1d5893-44b7-485e-b79e-f12124db6ff5)
+![Train5D: digital health, built on five pillars](https://raw.githubusercontent.com/Train5d/.github/main/profile/banner.png)
 
 # Train5D
 
