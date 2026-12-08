@@ -1,4 +1,4 @@
-![Train5D: digital health, built on five pillars](https://raw.githubusercontent.com/Train5d/.github/main/profile/banner.png)
+![Train5D: digital health, built on five pillars](https://github.com/Train5d/.github/raw/main/profile/banner.png)
 
 # Train5D
 
