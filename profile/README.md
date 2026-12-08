@@ -1,4 +1,7 @@
-![Train5D: digital health, built on five pillars](https://github.com/Train5d/.github/raw/main/profile/banner-5pillars.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Train5d/.github/raw/main/profile/banner-5pillars-dark.png">
+  <img alt="Train5D: digital health, built on five pillars" src="https://github.com/Train5d/.github/raw/main/profile/banner-5pillars.png">
+</picture>
 
 # Train5D
 
